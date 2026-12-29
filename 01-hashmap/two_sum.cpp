@@ -30,7 +30,11 @@ int main()
     {
         for( const auto& x : result )
         cout<< x << " ";
-    }    
+    }
+    else
+    {
+        cout<<"Pair Not Available the given input";
+    }
 
     return 0;
 }
