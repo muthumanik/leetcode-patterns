@@ -16,11 +16,12 @@ g++ -std=c++17 01-hashmap/two_sum.cpp -o two_sum && ./two_sum
 | HashMap | 217. Contains Duplicate | [contains_duplicate.cpp](01-hashmap/contains_duplicate.cpp) |
 | HashMap | 242. Valid Anagram | [valid_anagram.cpp](01-hashmap/valid_anagram.cpp) |
 | Two Pointers | 125. Valid Palindrome | [valid_palindrome.cpp](02-two-pointers/valid_palindrome.cpp) |
+| Two Pointers | 167. Two Sum II | [two_sum_ii.cpp](02-two-pointers/two_sum_ii.cpp) |
 
 ## Progress
 
 - [x] 1. HashMap
-- [ ] 2. Two Pointers
+- [x] 2. Two Pointers
 - [ ] 3. Sliding Window
 - [ ] 4. Binary Search
 - [ ] 5. Stack
