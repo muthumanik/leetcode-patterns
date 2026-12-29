@@ -1,0 +1,30 @@
+# LeetCode Patterns in C++
+
+Interview practice, one pattern at a time. Each file has the idea, the complexity and a small test.
+
+## Run a program
+
+```bash
+g++ -std=c++17 01-hashmap/two_sum.cpp -o two_sum && ./two_sum
+```
+
+## Solutions
+
+| Pattern | Problem | Code |
+|---|---|---|
+| HashMap | 1. Two Sum | [two_sum.cpp](01-hashmap/two_sum.cpp) |
+| HashMap | 217. Contains Duplicate | [contains_duplicate.cpp](01-hashmap/contains_duplicate.cpp) |
+| HashMap | 242. Valid Anagram | [valid_anagram.cpp](01-hashmap/valid_anagram.cpp) |
+
+## Progress
+
+- [x] 1. HashMap
+- [ ] 2. Two Pointers
+- [ ] 3. Sliding Window
+- [ ] 4. Binary Search
+- [ ] 5. Stack
+- [ ] 6. Linked List
+- [ ] 7. Tree
+- [ ] 8. Heap
+- [ ] 9. DP
+- [ ] 10. Graph
