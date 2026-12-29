@@ -20,13 +20,14 @@ g++ -std=c++17 01-hashmap/two_sum.cpp -o two_sum && ./two_sum
 | Sliding Window | 643. Maximum Average Subarray I | [max_average_subarray.cpp](03-sliding-window/max_average_subarray.cpp) |
 | Sliding Window | 3. Longest Substring Without Repeating Characters | [longest_substring.cpp](03-sliding-window/longest_substring.cpp) |
 | Binary Search | 704. Binary Search | [binary_search.cpp](04-binary-search/binary_search.cpp) |
+| Binary Search | 33. Search in Rotated Sorted Array | [search_rotated_array.cpp](04-binary-search/search_rotated_array.cpp) |
 
 ## Progress
 
 - [x] 1. HashMap
 - [x] 2. Two Pointers
 - [x] 3. Sliding Window
-- [ ] 4. Binary Search
+- [x] 4. Binary Search
 - [ ] 5. Stack
 - [ ] 6. Linked List
 - [ ] 7. Tree
