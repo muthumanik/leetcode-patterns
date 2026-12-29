@@ -17,6 +17,7 @@ g++ -std=c++17 01-hashmap/two_sum.cpp -o two_sum && ./two_sum
 | HashMap | 242. Valid Anagram | [valid_anagram.cpp](01-hashmap/valid_anagram.cpp) |
 | Two Pointers | 125. Valid Palindrome | [valid_palindrome.cpp](02-two-pointers/valid_palindrome.cpp) |
 | Two Pointers | 167. Two Sum II | [two_sum_ii.cpp](02-two-pointers/two_sum_ii.cpp) |
+| Sliding Window | 643. Maximum Average Subarray I | [max_average_subarray.cpp](03-sliding-window/max_average_subarray.cpp) |
 
 ## Progress
 
