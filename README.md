@@ -15,6 +15,7 @@ g++ -std=c++17 01-hashmap/two_sum.cpp -o two_sum && ./two_sum
 | HashMap | 1. Two Sum | [two_sum.cpp](01-hashmap/two_sum.cpp) |
 | HashMap | 217. Contains Duplicate | [contains_duplicate.cpp](01-hashmap/contains_duplicate.cpp) |
 | HashMap | 242. Valid Anagram | [valid_anagram.cpp](01-hashmap/valid_anagram.cpp) |
+| Two Pointers | 125. Valid Palindrome | [valid_palindrome.cpp](02-two-pointers/valid_palindrome.cpp) |
 
 ## Progress
 
