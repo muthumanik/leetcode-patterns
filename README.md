@@ -19,6 +19,7 @@ g++ -std=c++17 01-hashmap/two_sum.cpp -o two_sum && ./two_sum
 | Two Pointers | 167. Two Sum II | [two_sum_ii.cpp](02-two-pointers/two_sum_ii.cpp) |
 | Sliding Window | 643. Maximum Average Subarray I | [max_average_subarray.cpp](03-sliding-window/max_average_subarray.cpp) |
 | Sliding Window | 3. Longest Substring Without Repeating Characters | [longest_substring.cpp](03-sliding-window/longest_substring.cpp) |
+| Binary Search | 704. Binary Search | [binary_search.cpp](04-binary-search/binary_search.cpp) |
 
 ## Progress
 
