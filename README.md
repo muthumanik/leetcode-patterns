@@ -22,6 +22,7 @@ g++ -std=c++17 01-hashmap/two_sum.cpp -o two_sum && ./two_sum
 | Binary Search | 704. Binary Search | [binary_search.cpp](04-binary-search/binary_search.cpp) |
 | Binary Search | 33. Search in Rotated Sorted Array | [search_rotated_array.cpp](04-binary-search/search_rotated_array.cpp) |
 | Stack | 20. Valid Parentheses | [valid_parentheses.cpp](05-stack/valid_parentheses.cpp) |
+| Stack | 155. Min Stack | [min_stack.cpp](05-stack/min_stack.cpp) |
 
 ## Progress
 
@@ -29,7 +30,7 @@ g++ -std=c++17 01-hashmap/two_sum.cpp -o two_sum && ./two_sum
 - [x] 2. Two Pointers
 - [x] 3. Sliding Window
 - [x] 4. Binary Search
-- [ ] 5. Stack
+- [x] 5. Stack
 - [ ] 6. Linked List
 - [ ] 7. Tree
 - [ ] 8. Heap
